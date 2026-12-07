@@ -29,7 +29,8 @@ function navHtml() {
         </button>
       </div>
       <div class="nav-links" id="nav-links">
-        <a href="/#work">Work</a>
+        <a href="/#ventures">Portfolio</a>
+        <a href="/#services">Services</a>
         <a href="/book.html">Book</a>
         ${writingDropdown()}
         <a href="/about.html">About</a>
