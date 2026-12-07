@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=24">  <script defer src="/assets/analytics.js"></script>
+  <link rel="stylesheet" href="styles.css?v=25">  <script defer src="/assets/analytics.js"></script>
 <!--SEO:HEAD-->
   <script type="application/ld+json">
 {
@@ -161,77 +161,46 @@
     </div>
   </nav>
 
-  <!-- Hero (minimal: name + title) -->
+  <!-- Hero footage: Pexels video 5182923 by Tima Miroshnichenko, used under the Pexels license. -->
   <header class="hero hero-minimal">
-    <div class="hero-motion" aria-hidden="true">
-      <svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid meet" role="presentation">
+    <div class="hero-video-stage" aria-hidden="true">
+      <video class="hero-pitcher-video" autoplay muted loop playsinline preload="metadata" poster="assets/video/pitcher-telemetry-poster.jpg">
+        <source src="assets/video/pitcher-telemetry.mp4" type="video/mp4">
+      </video>
+      <svg class="hero-telemetry" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="presentation">
         <defs>
-          <linearGradient id="tronStroke" x1="0" x2="1">
-            <stop offset="0" stop-color="#00D4B8"/>
-            <stop offset="1" stop-color="#84FFF0"/>
+          <pattern id="telemetryDots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="1" fill="#84fff0" opacity=".22"/>
+          </pattern>
+          <linearGradient id="scanFade" x1="0" x2="1">
+            <stop offset="0" stop-color="#00d4b8" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#84fff0" stop-opacity=".48"/>
+            <stop offset="1" stop-color="#00d4b8" stop-opacity="0"/>
           </linearGradient>
-          <linearGradient id="goldStroke" x1="0" x2="1">
-            <stop offset="0" stop-color="#C4874D"/>
-            <stop offset="1" stop-color="#FFD3A5"/>
-          </linearGradient>
-          <filter id="neonGlow" x="-70%" y="-70%" width="240%" height="240%">
-            <feGaussianBlur stdDeviation="4" result="blur"/>
-            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-          </filter>
-          <filter id="ballGlow" x="-250%" y="-250%" width="600%" height="600%">
-            <feGaussianBlur stdDeviation="7" result="blur"/>
-            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-          </filter>
-          <path id="longTossPath" d="M 290 335 Q 720 45 1150 330"/>
-          <path id="relayPath" d="M 730 260 Q 930 145 1140 330"/>
         </defs>
-
-        <g class="diamond-grid">
-          <path d="M720 105 L1290 595 L720 770 L150 595 Z"/>
-          <path d="M720 260 L1030 535 L720 655 L410 535 Z"/>
-          <path d="M0 665 H1440"/>
+        <rect width="1440" height="900" fill="url(#telemetryDots)" class="telemetry-dot-field"/>
+        <g class="telemetry-frame">
+          <path d="M80 170V95H155 M1285 95H1360V170 M80 730V805H155 M1285 805H1360V730"/>
+          <path d="M720 120V198 M720 702V780 M390 450H480 M960 450H1050"/>
         </g>
-
-        <path class="throw-arc throw-arc-main" d="M 290 335 Q 720 45 1150 330"/>
-        <path class="throw-arc throw-arc-relay" d="M 730 260 Q 930 145 1140 330"/>
-
-        <g class="tron-player tron-player-left" transform="translate(210 490) rotate(-5)">
-          <circle class="player-head" cx="0" cy="-142" r="28"/>
-          <path class="player-core" d="M-18 -112 Q-48 -58 -32 18 L-12 74 M-22 -94 Q34 -78 58 -32 L100 -74 M-31 18 L-82 105 M-8 72 L48 142"/>
-          <path class="player-accent" d="M-24 -96 L21 -74 L-7 -5 L-31 18 M51 -34 L89 -69"/>
-          <circle class="player-joint" cx="99" cy="-75" r="7"/>
-          <circle class="player-joint" cx="-82" cy="105" r="6"/>
-          <path class="player-ground" d="M-118 145 Q0 123 116 145"/>
+        <g class="telemetry-reticle">
+          <circle cx="720" cy="445" r="184"/>
+          <circle cx="720" cy="445" r="132"/>
+          <path d="M720 231V287 M720 603V659 M506 445H562 M878 445H934"/>
         </g>
-
-        <g class="tron-player tron-player-center" transform="translate(720 340) scale(.72)">
-          <circle class="player-head" cx="0" cy="-142" r="28"/>
-          <path class="player-core" d="M-18 -112 Q-38 -55 -24 15 L-9 70 M-24 -84 L-82 -42 M-3 -86 L64 -47 M-24 15 L-67 103 M-8 67 L43 132"/>
-          <path class="player-accent" d="M-20 -96 L20 -74 L-5 -2 L-24 15"/>
-          <circle class="player-joint" cx="-82" cy="-42" r="7"/>
-          <circle class="player-joint" cx="64" cy="-47" r="7"/>
+        <g class="telemetry-chain">
+          <path d="M704 322L674 402L732 474L682 573 M674 402L788 408L827 337 M732 474L790 582"/>
+          <circle cx="704" cy="322" r="8"/><circle cx="674" cy="402" r="8"/>
+          <circle cx="788" cy="408" r="8"/><circle cx="827" cy="337" r="8"/>
+          <circle cx="732" cy="474" r="8"/><circle cx="682" cy="573" r="8"/><circle cx="790" cy="582" r="8"/>
         </g>
-
-        <g class="tron-player tron-player-right" transform="translate(1230 490) rotate(5)">
-          <circle class="player-head" cx="0" cy="-142" r="28"/>
-          <path class="player-core" d="M18 -112 Q48 -58 32 18 L12 74 M22 -94 Q-34 -78 -58 -32 L-102 -70 M31 18 L82 105 M8 72 L-48 142"/>
-          <path class="player-accent" d="M24 -96 L-21 -74 L7 -5 L31 18 M-52 -34 L-91 -66"/>
-          <path class="glove" d="M-105 -84 Q-127 -78 -122 -55 Q-109 -42 -92 -57 Q-88 -72 -105 -84 Z"/>
-          <circle class="player-joint" cx="82" cy="105" r="6"/>
-          <path class="player-ground" d="M-116 145 Q0 123 118 145"/>
-        </g>
-
-        <circle class="moving-baseball moving-baseball-main" r="9" fill="#FFF5DE" filter="url(#ballGlow)">
-          <animateMotion dur="4.8s" repeatCount="indefinite" keyTimes="0;0.08;0.5;0.92;1" keyPoints="0;0;1;1;0" calcMode="spline" keySplines=".2 0 .25 1; .2 0 .25 1; .2 0 .25 1; .2 0 .25 1">
-            <mpath href="#longTossPath"/>
-          </animateMotion>
-        </circle>
-        <circle class="moving-baseball moving-baseball-relay" r="6" fill="#84FFF0" filter="url(#ballGlow)">
-          <animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" keyTimes="0;0.12;0.5;0.88;1" keyPoints="0;0;1;1;0" calcMode="spline" keySplines=".2 0 .25 1; .2 0 .25 1; .2 0 .25 1; .2 0 .25 1">
-            <mpath href="#relayPath"/>
-          </animateMotion>
-        </circle>
+        <path class="telemetry-vector" d="M825 337 Q1035 245 1260 315"/>
+        <path class="telemetry-ground" d="M300 663 Q720 622 1140 663"/>
+        <rect class="telemetry-scan" x="120" y="0" width="1200" height="3" fill="url(#scanFade)"/>
+        <g class="telemetry-label telemetry-label-left"><text x="105" y="205">KINETIC CHAIN</text><text x="105" y="230">MOTION TRACE / LIVE</text></g>
+        <g class="telemetry-label telemetry-label-right"><text x="1130" y="655">RELEASE VECTOR</text><text x="1130" y="680">FRAME ANALYSIS</text></g>
       </svg>
+      <div class="hero-video-grain"></div>
     </div>
     <div class="hero-min">
       <h1 class="hero-headline animate-in" data-delay="0">Nathan Critchett</h1>
