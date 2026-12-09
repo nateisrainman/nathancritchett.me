@@ -2877,7 +2877,11 @@ body { font-size: 1.05rem; }
 @keyframes grainShift { 0% { transform: translate3d(0, 0, 0); } 25% { transform: translate3d(3%, -2%, 0); } 50% { transform: translate3d(-2%, 3%, 0); } 75% { transform: translate3d(2%, 2%, 0); } 100% { transform: translate3d(-3%, -2%, 0); } }
 
 @media (max-width: 820px) {
-  .hero-pitcher-video { object-position: center center; opacity: 0.78; }
+  .hero-pitcher-video {
+    object-position: 20% center;
+    opacity: 1;
+    filter: contrast(1.22) brightness(1.2) saturate(0.7);
+  }
   .hero-telemetry { width: 145%; left: -22.5%; opacity: 0.56; }
   .telemetry-label { display: none; }
   .hero-minimal .hero-headline { font-size: clamp(3.15rem, 16vw, 5rem); }
